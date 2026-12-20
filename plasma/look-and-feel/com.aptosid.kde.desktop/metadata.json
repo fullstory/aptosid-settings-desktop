@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "kelvmod@gmail.com",
+                "Name": "Kel Modderman"
+            }
+        ],
+        "EnabledByDefault": true,
+        "Id": "com.aptosid.kde.desktop",
+        "License": "GPL-2.0+",
+        "Name": "aptosid-nemesis",
+        "Version": "0.1",
+        "Website": "https://github.com/fullstory/aptosid-settings-kde"
+    },
+    "X-Plasma-APIVersion": "2"
+}

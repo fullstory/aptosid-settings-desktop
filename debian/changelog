@@ -7,6 +7,8 @@ aptosid-settings-desktop (1:20261221.1) UNRELEASED; urgency=medium
   * The aptosid emblems match the Ψαμάθη artwork: the installer's icon
     is Fred in a burnt amber dish, and the menu button's Fred is sand.
   * The Plasma login screen shows the Ψαμάθη dawn wallpaper.
+  * Plasma 6 can find the aptosid global theme: it now has a
+    metadata.json instead of metadata.desktop.
 
  -- Kel Modderman <kelvmod@gmail.com>  Mon, 21 Dec 2026 19:56:17 +1000
 
