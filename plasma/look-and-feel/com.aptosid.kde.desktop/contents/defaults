@@ -10,6 +10,9 @@ Theme=breeze-dark
 [kdeglobals][KDE]
 widgetStyle=Breeze
 
+[ksplashrc][KSplash]
+Theme=aptosid-psamathe
+
 [kwinrc][DesktopSwitcher]
 LayoutName=org.kde.breeze.desktop
 

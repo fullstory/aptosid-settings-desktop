@@ -164,6 +164,7 @@ Description: provide default Hyprland settings for aptosid
 Package: aptosid-settings-kde
 Depends: ${misc:Depends},
  aptosid-art-kde,
+ aptosid-art-ksplash-psamathe,
  aptosid-art-wallpaper-psamathe,
  aptosid-settings-common,
  kwin-wayland
