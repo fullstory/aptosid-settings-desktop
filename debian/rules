@@ -17,13 +17,16 @@ create-watermark:
 		false ; \
 	fi
 
-	# plymouth spinner watermark (fred). The emblem is black line art, but the
-	# spinner theme paints on a black background, so it is recoloured white via
-	# -negate to stay legible, and normalised to 8-bit RGBA for plymouth's PNG
-	# loader.
+	# plymouth spinner watermark (fred). The emblem is put back to black line
+	# art, but the spinner theme paints on a black background, so it is
+	# recoloured white via -negate to stay legible, and normalised to 8-bit
+	# RGBA for plymouth's PNG loader.
 	[ -r $(CURDIR)/emblem-aptosid-fred.svg ] || false
+	sed -e 's/#f3d9a6/#ffffff/g' -e 's/#1a1230/#000000/g' -e 's/#a8977a/#7d7d7d/g' \
+		$(CURDIR)/emblem-aptosid-fred.svg > $(CURDIR)/plymouth/watermark.svg
 	inkscape --export-type="png" --export-width=128 --export-height=128 \
 		--export-filename="$(CURDIR)/plymouth/watermark.png" \
-		$(CURDIR)/emblem-aptosid-fred.svg
+		$(CURDIR)/plymouth/watermark.svg
+	$(RM) $(CURDIR)/plymouth/watermark.svg
 	magick "$(CURDIR)/plymouth/watermark.png" -channel RGB -negate +channel \
 		-define png:color-type=6 PNG32:"$(CURDIR)/plymouth/watermark.png"
