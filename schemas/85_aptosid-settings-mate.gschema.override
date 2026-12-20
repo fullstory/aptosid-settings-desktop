@@ -1,5 +1,5 @@
 [org.mate.background]
-picture-filename='/usr/share/wallpapers/aptosid-nemesis-wide.png'
+picture-filename='/usr/share/wallpapers/aptosid-psamathe.png'
 picture-options='zoom'
 draw-background=true
 
@@ -35,4 +35,4 @@ center-new-windows=false
 notify-discharging=false
 
 [x.dm.slick-greeter]
-background='/usr/share/wallpapers/aptosid-nemesis-wide.png'
+background='/usr/share/wallpapers/aptosid-psamathe.png'

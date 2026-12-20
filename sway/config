@@ -40,7 +40,7 @@ include /etc/sway/config-vars.d/*
 ### Output configuration
 #
 # Default wallpaper
-output * bg /usr/share/wallpapers/aptosid-nemesis-wide.png fill
+output * bg /usr/share/wallpapers/aptosid-psamathe.png fill
 #
 # Example configuration:
 #

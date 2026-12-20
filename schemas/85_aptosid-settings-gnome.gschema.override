@@ -17,13 +17,13 @@ accent-color='orange'
 cursor-theme='Bibata-Modern-Ice'
 
 [org.gnome.desktop.background:GNOME]
-picture-uri='file:///usr/share/wallpapers/aptosid-nemesis-wide.png'
-picture-uri-dark='file:///usr/share/wallpapers/aptosid-nemesis-wide.png'
+picture-uri='file:///usr/share/wallpapers/aptosid-psamathe.png'
+picture-uri-dark='file:///usr/share/wallpapers/aptosid-psamathe.png'
 picture-options='zoom'
 
 [org.gnome.desktop.screensaver:GNOME]
-picture-uri='file:///usr/share/wallpapers/aptosid-nemesis-wide.png'
-picture-uri-dark='file:///usr/share/wallpapers/aptosid-nemesis-wide.png'
+picture-uri='file:///usr/share/wallpapers/aptosid-psamathe.png'
+picture-uri-dark='file:///usr/share/wallpapers/aptosid-psamathe.png'
 picture-options='zoom'
 
 [org.gnome.desktop.sound:GNOME]

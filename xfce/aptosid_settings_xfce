@@ -89,7 +89,7 @@ done
 xfconf-query --create --channel xfwm4 \
 	--property /general/workspace_count --type int --set 2
 
-WALLPAPER='/usr/share/wallpapers/aptosid-nemesis-wide.png'
+WALLPAPER='/usr/share/wallpapers/aptosid-psamathe.png'
 for ws in 0 1; do
 	for mon in $(xrandr | awk '$2 == "connected"{ print $1 }'); do
 		xfconf-query --create --channel xfce4-desktop \

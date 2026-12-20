@@ -64,7 +64,7 @@ Description: aptosid gtk theme default settings
 
 Package: aptosid-settings-budgie
 Depends: ${misc:Depends},
- aptosid-art-wallpaper-nemesis,
+ aptosid-art-wallpaper-psamathe,
  aptosid-settings-common
 Recommends: xdg-browser-launcher,
  aptosid-settings-qt-style,
@@ -83,7 +83,7 @@ Description: provide default Budgie settings for aptosid
 
 Package: aptosid-settings-cinnamon
 Depends: ${misc:Depends},
- aptosid-art-wallpaper-nemesis,
+ aptosid-art-wallpaper-psamathe,
  aptosid-settings-common
 Recommends: aptosid-settings-qt-style,
  bibata-cursor-theme,
@@ -102,7 +102,7 @@ Description: provide default Cinnamon settings for aptosid
 
 Package: aptosid-settings-gnome
 Depends: ${misc:Depends},
- aptosid-art-wallpaper-nemesis,
+ aptosid-art-wallpaper-psamathe,
  aptosid-settings-common
 Recommends: aptosid-settings-qt-style,
  bibata-cursor-theme,
@@ -121,7 +121,7 @@ Description: provide default Gnome settings for aptosid
 
 Package: aptosid-settings-hyprland
 Depends: ${misc:Depends},
- aptosid-art-wallpaper-nemesis,
+ aptosid-art-wallpaper-psamathe,
  aptosid-settings-common,
  gawk,
  jq
@@ -164,7 +164,6 @@ Description: provide default Hyprland settings for aptosid
 Package: aptosid-settings-kde
 Depends: ${misc:Depends},
  aptosid-art-kde,
- aptosid-art-wallpaper-nemesis,
  aptosid-art-wallpaper-psamathe,
  aptosid-settings-common,
  kwin-wayland
@@ -246,7 +245,7 @@ Description: Waydroid kiosk (cage) Wayland session for aptosid
 
 Package: aptosid-settings-labwc
 Depends: ${misc:Depends},
- aptosid-art-wallpaper-nemesis,
+ aptosid-art-wallpaper-psamathe,
  aptosid-openbox-theme-kaunas,
  aptosid-settings-common
 Recommends: aptosid-settings-qt-style,
@@ -293,7 +292,7 @@ Description: Kaunas theme for openbox
 
 Package: aptosid-settings-lxde
 Depends: ${misc:Depends},
- aptosid-art-wallpaper-nemesis,
+ aptosid-art-wallpaper-psamathe,
  aptosid-openbox-theme-kaunas,
  aptosid-settings-common
 Recommends: aptosid-settings-qt-style,
@@ -311,7 +310,7 @@ Description: provide default LXDE settings for aptosid
 
 Package: aptosid-settings-lxqt
 Depends: ${misc:Depends},
- aptosid-art-wallpaper-nemesis,
+ aptosid-art-wallpaper-psamathe,
  aptosid-settings-common,
  gvfs
 Recommends: aptosid-settings-qt-style,
@@ -332,7 +331,7 @@ Description: provide default LXQt settings for aptosid
 
 Package: aptosid-settings-mate
 Depends: ${misc:Depends},
- aptosid-art-wallpaper-nemesis,
+ aptosid-art-wallpaper-psamathe,
  aptosid-settings-common
 Recommends: aptosid-settings-qt-style,
  bibata-cursor-theme,
@@ -352,7 +351,7 @@ Description: provide default MATE settings for aptosid
 
 Package: aptosid-settings-sway
 Depends: ${misc:Depends},
- aptosid-art-wallpaper-nemesis,
+ aptosid-art-wallpaper-psamathe,
  aptosid-settings-common
 Recommends: aptosid-settings-qt-style,
  bibata-cursor-theme,
@@ -392,7 +391,7 @@ Description: provide default Sway settings for aptosid
 
 Package: aptosid-settings-xfce
 Depends: ${misc:Depends},
- aptosid-art-wallpaper-nemesis,
+ aptosid-art-wallpaper-psamathe,
  aptosid-settings-common,
  gvfs
 Recommends: aptosid-settings-qt-style,

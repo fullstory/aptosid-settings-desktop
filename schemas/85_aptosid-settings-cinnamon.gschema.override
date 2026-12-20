@@ -32,8 +32,8 @@ tap-to-click = true
 event-sounds=false
 
 [org.cinnamon.desktop.background]
-picture-uri='file:///usr/share/wallpapers/aptosid-nemesis-wide.png'
+picture-uri='file:///usr/share/wallpapers/aptosid-psamathe.png'
 picture-options='zoom'
 
 [x.dm.slick-greeter]
-background='/usr/share/wallpapers/aptosid-nemesis-wide.png'
+background='/usr/share/wallpapers/aptosid-psamathe.png'

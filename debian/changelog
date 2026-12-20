@@ -9,6 +9,8 @@ aptosid-settings-desktop (1:20261221.1) UNRELEASED; urgency=medium
   * The Plasma login screen shows the Ψαμάθη dawn wallpaper.
   * Plasma 6 can find the aptosid global theme: it now has a
     metadata.json instead of metadata.desktop.
+  * Desktops, lock screens and login screens default to the Ψαμάθη dawn
+    wallpaper.
 
  -- Kel Modderman <kelvmod@gmail.com>  Mon, 21 Dec 2026 19:56:17 +1000
 
