@@ -14,6 +14,10 @@ aptosid-settings-desktop (1:20261221.1) UNRELEASED; urgency=medium
   * Plasma shows the Ψαμάθη splash screen while it starts.
   * Plasma's accent colour, folders included, is Ψαμάθη amber instead of
     Breeze blue.
+  * Yakuake starts hidden and opens on F12, without asking for a
+    shortcut first.
+  * Konsole and Yakuake use Ψαμάθη amber instead of Breeze blue: the
+    prompt, bold text and Yakuake's tabs.
 
  -- Kel Modderman <kelvmod@gmail.com>  Mon, 21 Dec 2026 19:56:17 +1000
 
