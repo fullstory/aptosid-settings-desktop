@@ -8,3 +8,4 @@ sddm.conf.d etc
 plasma usr/share
 color-schemes usr/share
 plasmalogin.conf.d usr/lib/plasmalogin
+avatars/Fred.png usr/share/plasma/avatars

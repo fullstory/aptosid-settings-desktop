@@ -18,6 +18,7 @@ aptosid-settings-desktop (1:20261221.1) UNRELEASED; urgency=medium
     shortcut first.
   * Konsole and Yakuake use Ψαμάθη amber instead of Breeze blue: the
     prompt, bold text and Yakuake's tabs.
+  * System Settings offers Fred as a user picture.
 
  -- Kel Modderman <kelvmod@gmail.com>  Mon, 21 Dec 2026 19:56:17 +1000
 
