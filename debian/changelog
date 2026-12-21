@@ -1,9 +1,5 @@
-aptosid-settings-desktop (1:20261221.1) UNRELEASED; urgency=medium
+aptosid-settings-desktop (1:20261221.1) unstable; urgency=medium
 
-  [ Stefan Lippers-Hollmann ]
-  * NOT RELEASED YET
-
-  [ Kel Modderman ]
   * The aptosid emblems match the Ψαμάθη artwork: the installer's icon
     is Fred in a burnt amber dish, and the menu button's Fred is sand.
   * The Plasma login screen shows the Ψαμάθη dawn wallpaper.
