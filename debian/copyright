@@ -34,6 +34,18 @@ Copyright: 2016-2018, David Mohammed <fossfreedom@ubuntu.com>
            2024, Kel Modderman <kelvmod@gmail.com>
 License: GPL-2+
 
+Files: color-schemes/*
+Copyright: Andrew Lake <jamboarder@gmail.com>
+           Marco Martin <notmart@gmail.com>
+           Nate Graham <nate@kde.org>
+           Noah Davis <noahadvs@gmail.com>
+           Neal Gompa <ngompa@kde.org>
+           David Redondo <kde@david-redondo.de>
+           Thomas Duckworth <tduck973564@gmail.com>
+           2026, Kel Modderman <kelvmod@gmail.com>
+License: LGPL-2+
+Comment: Derived from Breeze Dark (kde-style-breeze-data).
+
 Files: themes/Kaunas/*
 Copyright: Copyright (c) 2021 Dovidas
 License: MIT
@@ -93,3 +105,13 @@ License: GPL-2+
  .
  On Debian systems, the full text of the GNU General Public License
  version 2 can be found in the file "/usr/share/common-licenses/GPL-2".
+
+License: LGPL-2+
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Library General Public
+ License as published by the Free Software Foundation; either
+ version 2 of the License, or (at your option) any later version.
+ .
+ On Debian systems, the full text of the GNU Library General Public
+ License version 2 can be found in the file
+ "/usr/share/common-licenses/LGPL-2".
