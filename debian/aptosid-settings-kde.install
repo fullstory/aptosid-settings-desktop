@@ -4,3 +4,4 @@ konsole/aptosid.profile usr/share/konsole
 konsole/aptosid-yakuake-autostart.desktop etc/xdg/autostart
 sddm.conf.d etc
 plasma usr/share
+plasmalogin.conf.d usr/lib/plasmalogin
