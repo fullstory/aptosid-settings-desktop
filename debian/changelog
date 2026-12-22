@@ -1,9 +1,5 @@
-aptosid-settings-desktop (1:20261222.1) UNRELEASED; urgency=medium
+aptosid-settings-desktop (1:20261222.1) unstable; urgency=medium
 
-  [ Stefan Lippers-Hollmann ]
-  * NOT RELEASED YET
-
-  [ Kel Modderman ]
   * Plasma has three aptosid global themes to choose from: dawn, the
     default, dusk and light. Light has its own amber colour scheme.
   * Plasma panels use the theme's amber instead of Breeze blue, for new
