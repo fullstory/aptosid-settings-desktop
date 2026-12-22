@@ -12,7 +12,7 @@ xfconf-query --create --channel xfce4-session \
 	--property /general/AutoSave --type bool --set false
 
 xfconf-query --create --channel xsettings \
-	--property /Net/IconThemeName --type string --set 'Mint-Y-Blue'
+	--property /Net/IconThemeName --type string --set 'Mint-Y-Yaru'
 
 xfconf-query --create --channel xsettings \
 	--property /Net/ThemeName --type string --set 'Adwaita-dark'

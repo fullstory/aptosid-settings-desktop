@@ -20,6 +20,12 @@ aptosid-settings-desktop (1:20261222.2) UNRELEASED; urgency=medium
   * lxqt: the panel's volume control no longer forces ALSA.
   * lxqt: desktop labels are white and the highlight colour is amber, to
     match the Psamathe wallpaper.
+  * GNOME: Files is back in the dock, and an override for a key that
+    does not exist is gone.
+  * Budgie: dark title bars, to match the rest of the desktop.
+  * LXDE: the login screen shows the wallpaper, with slick-greeter.
+  * Xfce, LXDE: use the Mint-Y-Yaru icons too. So does pcmanfm-qt where
+    the desktop sets none.
 
  -- Stefan Lippers-Hollmann <s.l-h@gmx.de>  Tue, 22 Dec 2026 07:43:03 +0100
 

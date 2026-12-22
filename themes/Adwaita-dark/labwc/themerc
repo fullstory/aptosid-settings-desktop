@@ -1,0 +1,9 @@
+# labwc title bars to match GTK's Adwaita-dark
+window.active.title.bg.color: #303030
+window.inactive.title.bg.color: #242424
+window.active.label.text.color: #ffffff
+window.inactive.label.text.color: #919191
+window.active.button.unpressed.image.color: #ffffff
+window.inactive.button.unpressed.image.color: #919191
+window.active.border.color: #1b1b1b
+window.inactive.border.color: #1b1b1b

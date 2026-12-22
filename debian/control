@@ -297,6 +297,7 @@ Depends: ${misc:Depends},
  aptosid-openbox-theme-kaunas,
  aptosid-settings-common
 Recommends: aptosid-settings-qt-style,
+ bibata-cursor-theme,
  gnome-themes-extra,
  mint-y-icons,
  xdg-browser-launcher

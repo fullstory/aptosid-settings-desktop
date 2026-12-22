@@ -1,3 +1,4 @@
 schemas/*_aptosid-settings-budgie.gschema.override usr/share/glib-2.0/schemas
 budgie/*.ini etc/budgie-desktop
+themes/Adwaita-dark/labwc usr/share/themes/Adwaita-dark
 xdg/budgie-mimeapps.list etc/xdg
