@@ -1,6 +1,11 @@
 aptosid-settings-desktop (1:20261222.2) UNRELEASED; urgency=medium
 
+  [ Stefan Lippers-Hollmann ]
   * NOT RELEASED YET
+
+  [ Kel Modderman ]
+  * Plasma Bigscreen uses the lock screen's picture as its wallpaper,
+    not a random one of those installed.
 
  -- Stefan Lippers-Hollmann <s.l-h@gmx.de>  Tue, 22 Dec 2026 07:43:03 +0100
 
