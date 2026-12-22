@@ -319,8 +319,10 @@ Recommends: aptosid-settings-qt-style,
  mint-y-icons,
  xdg-browser-launcher
 Provides: lxqt-branding-debian
+Breaks: lxqt-panel (<< 2.3.2-4~)
 Conflicts: lxqt-branding-debian
-Replaces: lxqt-branding-debian
+Replaces: lxqt-branding-debian,
+ lxqt-panel (<< 2.3.2-4~)
 Architecture: all
 Description: provide default LXQt settings for aptosid
  Provides default settings for appearance and applications of the LXQt Desktop
