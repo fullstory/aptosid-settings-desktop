@@ -79,8 +79,8 @@ hl.config({
 
         -- https://wiki.hypr.land/Configuring/Basics/Variables/ for info about colors
         col = {
-            active_border   = { colors = {"rgba(5555ffff)", "rgba(ff55ffff)"}, angle = 45 },
-            inactive_border = "rgba(581d58ff)",
+            active_border   = { colors = {"rgba(f2b766ff)", "rgba(ff6fa8ff)"}, angle = 45 },
+            inactive_border = "rgba(3b1e3fff)",
         },
 
         -- Set to true to enable resizing windows by clicking and dragging on borders and gaps

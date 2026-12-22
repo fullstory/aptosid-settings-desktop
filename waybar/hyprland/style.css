@@ -1,16 +1,14 @@
-/* aptosid Hyprland waybar — "Nightsky".
-   Palette keyed to the Hyprland session (hyprtoolkit/hyprlock): a deep indigo
-   base carrying the blue -> magenta accent gradient of the window borders. */
-@define-color bg        #1d1d2e;
-@define-color bg-alt    #26263a;
-@define-color bg-hi     #2e2e46;
-@define-color fg        #d8d8d8;
-@define-color fg-dim    #6f6f9c;
-@define-color accent    #5555ff;
-@define-color accent2   #ff55ff;
-@define-color link      #7aa2ff;
-@define-color warning   #f0ffaa;
-@define-color critical  #ff29a8;
+/* aptosid Hyprland waybar — "Psamathe", the aptosid-psamathe wallpaper's palette. */
+@define-color bg        #1f1024;
+@define-color bg-alt    #2b1630;
+@define-color bg-hi     #3b1e3f;
+@define-color fg        #fff4e6;
+@define-color fg-dim    #b89fac;
+@define-color amber     #f2b766;
+@define-color sea       #2fd6c0;
+@define-color coral     #ff5c3e;
+@define-color rose      #ff6fa8;
+@define-color sand      #ffd08a;
 
 * {
     font-family: "Cantarell", "Font Awesome 7 Free", "Font Awesome 6 Free", "FontAwesome", "Noto Sans", sans-serif;
@@ -48,7 +46,7 @@ window#waybar {
     transition: background-color 0.2s ease;
 }
 
-/* Workspaces: dim when empty, blue->magenta gradient when active. */
+/* Workspaces: dim when empty, amber->rose gradient when active. */
 #workspaces {
     padding: 0 4px;
 }
@@ -76,33 +74,33 @@ window#waybar {
 
 #workspaces button.active {
     color: @bg;
-    background: linear-gradient(45deg, @accent, @accent2);
+    background: linear-gradient(45deg, @amber, @rose);
 }
 
-/* Status modules: neutral by default, cool accents where it reads well. */
+/* Status modules: neutral by default, accents where it reads well. */
 #clock {
-    color: @link;
+    color: @sea;
     font-weight: bold;
 }
 
 #power-profiles-daemon {
-    color: @link;
+    color: @sea;
 }
 
-/* Now-playing sits centred; a magenta pop against the cool ground. */
+/* Now-playing sits centred; rose. */
 #mpris {
-    color: @accent2;
+    color: @rose;
     font-style: italic;
 }
 
 #backlight {
-    color: @warning;
+    color: @sand;
 }
 
 /* User avatar + name (click opens home). */
-/* Application menu launcher (leftmost), the signature accent. */
+/* Application menu launcher (leftmost), rose. */
 #custom-appmenu {
-    color: @accent2;
+    color: @rose;
     font-size: 16px;
     padding: 2px 12px 0;
 }
@@ -112,11 +110,11 @@ window#waybar {
 }
 
 #user {
-    color: @link;
+    color: @sea;
 }
 
 #idle_inhibitor.activated {
-    color: @accent2;
+    color: @rose;
 }
 
 #wireplumber.muted {
@@ -124,15 +122,15 @@ window#waybar {
 }
 
 #battery.charging {
-    color: @accent;
+    color: @amber;
 }
 
 #battery.warning {
-    color: @warning;
+    color: @sand;
 }
 
 #battery.critical {
-    color: @critical;
+    color: @coral;
 }
 
 #battery.critical:not(.charging) {
@@ -146,13 +144,13 @@ window#waybar {
 @keyframes blink {
     to {
         color: @bg;
-        background-color: @critical;
+        background-color: @coral;
     }
 }
 
 tooltip {
     background-color: @bg;
-    border: 1px solid @accent;
+    border: 1px solid @amber;
     border-radius: 8px;
 }
 

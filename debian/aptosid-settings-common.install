@@ -8,6 +8,7 @@ xdg/mimeapps.list etc/xdg
 gtklock etc/xdg
 kitty etc/xdg
 uwsm/env etc/xdg/uwsm
+systemd/user/mako.service.d/aptosid.conf usr/lib/systemd/user/mako.service.d
 systemd/user/waybar.service.d/aptosid.conf usr/lib/systemd/user/waybar.service.d
 mako etc/xdg
 pastebin.d etc/xdg

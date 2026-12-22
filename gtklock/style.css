@@ -1,0 +1,42 @@
+/* aptosid gtklock, in the colours of the aptosid-psamathe wallpaper. */
+window {
+	background-color: #1f1024;
+	background-image: url("file:///usr/share/wallpapers/aptosid-psamathe-plain.png");
+	background-size: cover;
+	background-position: center;
+	color: #fff4e6;
+}
+
+#window-box {
+	background-color: rgba(31, 16, 36, 0.85);
+	border: 2px solid #f2b766;
+	border-radius: 12px;
+	padding: 40px;
+}
+
+entry {
+	background-color: rgba(59, 30, 63, 0.9);
+	background-image: none;
+	color: #f2b766;
+	border: 1px solid #5a3550;
+	box-shadow: none;
+}
+
+entry:focus {
+	border-color: #f2b766;
+}
+
+button {
+	background: #f2b766;
+	border: none;
+	box-shadow: none;
+	text-shadow: none;
+}
+
+button:hover {
+	background: #ffd08a;
+}
+
+button label {
+	color: #1f1024;
+}

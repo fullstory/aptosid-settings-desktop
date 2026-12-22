@@ -1,12 +1,12 @@
-/* aptosid wofi — Mocha (labwc). Matches the Waybar palette. */
+/* aptosid wofi — Psamathe (labwc). Matches the Waybar palette. */
 window {
     margin: 0;
-    border: 2px solid #cba6f7;
+    border: 2px solid #f2b766;
     border-radius: 12px;
-    background-color: rgba(30, 30, 46, 0.94);
+    background-color: rgba(31, 16, 36, 0.94);
     font-family: "Cantarell", "Noto Sans", sans-serif;
     font-size: 14px;
-    color: #cdd6f4;
+    color: #fff4e6;
 }
 
 #outer-box { margin: 12px; }
@@ -14,10 +14,10 @@ window {
 #input {
     margin-bottom: 10px;
     padding: 8px 12px;
-    border: 1px solid #313244;
+    border: 1px solid #3b1e3f;
     border-radius: 8px;
-    background-color: #313244;
-    color: #cdd6f4;
+    background-color: #2b1630;
+    color: #fff4e6;
 }
 
 #scroll { margin: 0; }
@@ -30,11 +30,11 @@ window {
 
 #img { margin-right: 8px; }
 #text,
-#entry label { color: #cdd6f4 !important; }
+#entry label { color: #fff4e6; }
 
 #entry:selected {
-    background: linear-gradient(45deg, #cba6f7, #89b4fa);
+    background: linear-gradient(45deg, #f2b766, #ff5c3e);
 }
 
 #entry:selected #text,
-#entry:selected label { color: #1e1e2e !important; }
+#entry:selected label { color: #1f1024; }

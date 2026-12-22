@@ -1,52 +1,55 @@
 /*
  * aptosid gtkgreet greeter styling.
  *
- * Cohesive with the Base16 Vice Dark sway colourscheme and the magenta/cyan
- * palette used by the tuigreet greeter: magenta (#ff29a8) frames and buttons,
- * cyan (#00eaff) input and focus. Not spin specific; shared via
+ * In the colours of the aptosid-psamathe wallpaper. Not spin specific; shared via
  * aptosid-settings-common so any Wayland spin can host gtkgreet.
  */
 
 window {
-	background-color: #181818;
-	background-image: url("file:///usr/share/wallpapers/aptosid-psamathe.png");
+	background-color: #1f1024;
+	background-image: url("file:///usr/share/wallpapers/aptosid-psamathe-plain.png");
 	background-size: cover;
 	background-position: center;
-	color: #e9e9e9;
+	color: #fff4e6;
 	font-family: "Noto Sans", sans-serif;
 }
 
 box#body {
-	background-color: rgba(24, 24, 24, 0.85);
-	border: 2px solid #ff29a8;
+	background-color: rgba(31, 16, 36, 0.85);
+	border: 2px solid #f2b766;
 	border-radius: 12px;
 	padding: 40px;
 }
 
 label {
-	color: #e9e9e9;
+	color: #fff4e6;
 }
 
 entry {
-	background-color: rgba(50, 50, 50, 0.9);
-	color: #00eaff;
-	border: 1px solid #3f3f3f;
+	background-color: rgba(59, 30, 63, 0.9);
+	color: #f2b766;
+	border: 1px solid #5a3550;
+	box-shadow: none;
 	border-radius: 6px;
 	padding: 6px 10px;
 }
 
 entry:focus {
-	border-color: #00eaff;
+	border-color: #f2b766;
 }
 
 button {
-	background: #ff29a8;
-	color: #181818;
+	background: #f2b766;
+	color: #1f1024;
 	border: none;
 	border-radius: 6px;
 	padding: 6px 16px;
 }
 
 button:hover {
-	background: #ff3d81;
+	background: #ffd08a;
+}
+
+button label {
+	color: #1f1024;
 }
