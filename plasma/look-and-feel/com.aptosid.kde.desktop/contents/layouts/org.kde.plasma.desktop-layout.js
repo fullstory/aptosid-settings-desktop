@@ -20,6 +20,11 @@ for (var j = 0; j < desktopsArray.length; j++) {
         newPanel.addWidget(widgetType);
     }
     for (const widget of newPanel.widgets()) {
+        if (widget.type === "org.kde.plasma.kicker") {
+            widget.currentConfigGroup = ["General"];
+            widget.writeConfig("icon", "emblem-aptosid-fred");
+            widget.reloadConfig();
+        }
         if (widget.type === "org.kde.plasma.icontasks") {
             var launchers = [
                 "applications:aptosid-xdg-browser-launcher.desktop",

@@ -13,17 +13,11 @@ widgetStyle=Breeze
 [ksplashrc][KSplash]
 Theme=aptosid-psamathe
 
-[kwinrc][DesktopSwitcher]
-LayoutName=org.kde.breeze.desktop
-
-[kwinrc][WindowSwitcher]
-LayoutName=org.kde.breeze.desktop
-
 [kwinrc][org.kde.kdecoration2]
 library=org.kde.breeze
 
 [plasmarc][Theme]
-name=breeze-dark
+name=default
 
 [Wallpaper]
 Image=aptosid-psamathe

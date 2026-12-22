@@ -1,2 +1,4 @@
 [KDE]
 LookAndFeelPackage=com.aptosid.kde.desktop
+DefaultLightLookAndFeel=com.aptosid.kde.light.desktop
+DefaultDarkLookAndFeel=com.aptosid.kde.dusk.desktop

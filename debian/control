@@ -165,7 +165,7 @@ Package: aptosid-settings-kde
 Depends: ${misc:Depends},
  aptosid-art-kde,
  aptosid-art-ksplash-psamathe,
- aptosid-art-wallpaper-psamathe,
+ aptosid-art-wallpaper-psamathe (>= 20261222.1~),
  aptosid-settings-common,
  kwin-wayland
 Recommends: xdg-browser-launcher,

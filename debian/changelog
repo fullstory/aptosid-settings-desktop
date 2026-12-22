@@ -1,8 +1,18 @@
-aptosid-settings-desktop (1:20261221.2) UNRELEASED; urgency=medium
+aptosid-settings-desktop (1:20261222.1) UNRELEASED; urgency=medium
 
+  [ Stefan Lippers-Hollmann ]
   * NOT RELEASED YET
 
- -- Stefan Lippers-Hollmann <s.l-h@gmx.de>  Mon, 21 Dec 2026 15:35:00 +0100
+  [ Kel Modderman ]
+  * Plasma has three aptosid global themes to choose from: dawn, the
+    default, dusk and light. Light has its own amber colour scheme.
+  * Plasma panels use the theme's amber instead of Breeze blue, for new
+    users and after choosing a theme.
+  * Resetting the Plasma layout keeps Fred on the menu button.
+  * Plasma's "Switch to Dark Mode at Night", off by default, goes from
+    light by day to dusk at night.
+
+ -- Kel Modderman <kelvmod@gmail.com>  Tue, 22 Dec 2026 11:37:27 +1000
 
 aptosid-settings-desktop (1:20261221.1) unstable; urgency=medium
 
