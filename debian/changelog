@@ -1,9 +1,5 @@
-aptosid-settings-desktop (1:20261223.1) UNRELEASED; urgency=medium
+aptosid-settings-desktop (1:20261223.1) unstable; urgency=medium
 
-  [ Stefan Lippers-Hollmann ]
-  * NOT RELEASED YET
-
-  [ Kel Modderman ]
   * Plasma Bigscreen uses the lock screen's picture as its wallpaper,
     not a random one of those installed.
   * sway, labwc and Hyprland take their colours from the Psamathe
