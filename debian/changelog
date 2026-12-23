@@ -1,9 +1,5 @@
-aptosid-settings-desktop (1:20261223.2) UNRELEASED; urgency=medium
+aptosid-settings-desktop (1:20261223.2) unstable; urgency=medium
 
-  [ Stefan Lippers-Hollmann ]
-  * NOT RELEASED YET
-
-  [ Kel Modderman ]
   * MATE: Pluma opens without line numbers and current line highlight,
     they were white on white in the dark theme.
 
