@@ -1,4 +1,4 @@
-aptosid-settings-desktop (1:20261222.2) UNRELEASED; urgency=medium
+aptosid-settings-desktop (1:20261223.1) UNRELEASED; urgency=medium
 
   [ Stefan Lippers-Hollmann ]
   * NOT RELEASED YET
@@ -26,8 +26,11 @@ aptosid-settings-desktop (1:20261222.2) UNRELEASED; urgency=medium
   * LXDE: the login screen shows the wallpaper, with slick-greeter.
   * Xfce, LXDE: use the Mint-Y-Yaru icons too. So does pcmanfm-qt where
     the desktop sets none.
+  * labwc, lxqt: GTK 4 windows have minimize and maximize buttons too,
+    not only close.
+  * lxde: recommend bibata-cursor-theme, the cursor theme we set.
 
- -- Stefan Lippers-Hollmann <s.l-h@gmx.de>  Tue, 22 Dec 2026 07:43:03 +0100
+ -- Kel Modderman <kelvmod@gmail.com>  Wed, 23 Dec 2026 10:14:56 +1000
 
 aptosid-settings-desktop (1:20261222.1) unstable; urgency=medium
 
