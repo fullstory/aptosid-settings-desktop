@@ -32,6 +32,7 @@ window#waybar {
 #mpris,
 #battery,
 #idle_inhibitor,
+#cpu,
 #power-profiles-daemon,
 #backlight,
 #wireplumber,

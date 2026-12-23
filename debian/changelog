@@ -57,6 +57,9 @@ aptosid-settings-desktop (1:20261223.1) UNRELEASED; urgency=medium
     pulsemixer. Both suit the keyboard.
   * Hyprland: add hyprsunset, SUPER + N switches the night light. Image
     viewers are tiled like other windows.
+  * sway, Hyprland: keys for terminal tools: btop, ranger, aptosid-irc,
+    qalc, nmtui, ncdu and pulsemixer. The bar shows the CPU load, a
+    click opens btop.
 
  -- Kel Modderman <kelvmod@gmail.com>  Wed, 23 Dec 2026 14:00:53 +1000
 

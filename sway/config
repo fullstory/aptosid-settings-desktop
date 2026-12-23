@@ -261,6 +261,17 @@ bindsym $mod+r mode "resize"
     # Pick a colour (copied to clipboard)
     bindsym $mod+p exec hyprpicker -a -f hex -n
 
+    # Terminal tools, the same keys as on Hyprland. They close without a question.
+    set $tool $term -o confirm_os_window_close=0 -e
+    bindsym $mod+Ctrl+b exec $tool btop
+    bindsym $mod+Ctrl+e exec $tool ranger --cmd="set preview_images true" --cmd="set preview_images_method kitty"
+    bindsym $mod+Ctrl+i exec $tool aptosid-irc --tty
+    bindsym $mod+Ctrl+k exec $tool qalc
+    bindsym $mod+Ctrl+n exec $tool nmtui
+    bindsym $mod+Ctrl+u exec $tool ncdu
+    bindsym $mod+Ctrl+v exec $tool pulsemixer
+    bindsym XF86Calculator exec $tool qalc
+
 #
 # Status Bar:
 #

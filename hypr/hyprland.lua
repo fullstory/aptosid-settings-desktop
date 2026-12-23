@@ -233,6 +233,16 @@ hl.bind(mainMod .. " + P",      hl.dsp.window.pseudo(),                        {
 hl.bind(mainMod .. " + J",      hl.dsp.layout("togglesplit"),                  { description = "toggle split direction (dwindle)" })
 hl.bind(mainMod .. " + F",      hl.dsp.window.fullscreen(),                    { description = "fullscreen" })
 hl.bind(mainMod .. " + V",      hl.dsp.window.float({ action = "toggle" }),    { description = "toggle floating" })
+-- Terminal tools, the same keys as on sway. They close without a question.
+local tool = terminal .. " -o confirm_os_window_close=0 -e "
+hl.bind(mainMod .. " + CTRL + B", hl.dsp.exec_cmd(tool .. "btop"), { description = "system monitor (terminal)" })
+hl.bind(mainMod .. " + CTRL + E", hl.dsp.exec_cmd(tool .. [[ranger --cmd="set preview_images true" --cmd="set preview_images_method kitty"]]), { description = "files (terminal)" })
+hl.bind(mainMod .. " + CTRL + I", hl.dsp.exec_cmd(tool .. "aptosid-irc --tty"), { description = "IRC, #aptosid (terminal)" })
+hl.bind(mainMod .. " + CTRL + K", hl.dsp.exec_cmd(tool .. "qalc"), { description = "calculator (terminal)" })
+hl.bind(mainMod .. " + CTRL + N", hl.dsp.exec_cmd(tool .. "nmtui"), { description = "network (terminal)" })
+hl.bind(mainMod .. " + CTRL + U", hl.dsp.exec_cmd(tool .. "ncdu"), { description = "disk usage (terminal)" })
+hl.bind(mainMod .. " + CTRL + V", hl.dsp.exec_cmd(tool .. "pulsemixer"), { description = "volume (terminal)" })
+hl.bind("XF86Calculator", hl.dsp.exec_cmd(tool .. "qalc"))
 hl.bind(mainMod .. " + slash",  hl.dsp.exec_cmd(terminal .. " -e /usr/libexec/aptosid-settings-hyprland/aptosid-hypr-hints --welcome"), { description = "show this keybinding cheatsheet" })
 
 -- Move focus with mainMod + arrow keys

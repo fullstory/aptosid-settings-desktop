@@ -56,6 +56,15 @@ cat <<'EOF'
    Super + Shift + minus    move window to scratchpad
    Super + minus            show / cycle scratchpad windows
 
+  Terminal tools
+   Super + Ctrl + b         system monitor
+   Super + Ctrl + e         files
+   Super + Ctrl + i         IRC, #aptosid
+   Super + Ctrl + k         calculator
+   Super + Ctrl + n         network
+   Super + Ctrl + u         disk usage
+   Super + Ctrl + v         volume
+
   Screenshots
    Print                    screenshot to ~/screenshots
    Super + Print            screenshot a selected region

@@ -20,6 +20,7 @@
     "modules-right": [
         "battery",
         "idle_inhibitor",
+        "cpu",
         "power-profiles-daemon",
         "backlight",
         "wireplumber",
@@ -98,6 +99,11 @@
         "format-alt": "{time} {icon}",
         "format-icons": ["", "", "", "", ""]
     },
+    "cpu": {
+        "interval": 5,
+        "format": "{usage}% ",
+        "on-click": "kitty -o confirm_os_window_close=0 -e btop"
+    },
     "power-profiles-daemon": {
         "format": "{icon}",
         "tooltip-format": "Power profile: {profile}\nDriver: {driver}",
@@ -112,7 +118,7 @@
     "wireplumber": {
         "format": "{volume}% {icon}",
         "format-muted": "",
-        "on-click": "kitty -e pulsemixer",
+        "on-click": "kitty -o confirm_os_window_close=0 -e pulsemixer",
         "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
         "format-icons": ["", "", ""]
     },
