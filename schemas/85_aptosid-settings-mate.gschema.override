@@ -37,5 +37,9 @@ center-new-windows=false
 [org.mate.power-manager]
 notify-discharging=false
 
+[org.mate.pluma]
+display-line-numbers=false
+highlight-current-line=false
+
 [x.dm.slick-greeter]
 background='/usr/share/wallpapers/aptosid-psamathe.png'
