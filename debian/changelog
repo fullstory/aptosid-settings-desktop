@@ -1,8 +1,17 @@
-aptosid-settings-desktop (1:20261223.3) UNRELEASED; urgency=medium
+aptosid-settings-desktop (1:20261224.1) UNRELEASED; urgency=medium
 
+  [ Stefan Lippers-Hollmann ]
   * NOT RELEASED YET
 
- -- Stefan Lippers-Hollmann <s.l-h@gmx.de>  Wed, 23 Dec 2026 20:03:54 +0100
+  [ Kel Modderman ]
+  * aptosid-settings-kde: new example script psamathe.sh, it sets the
+    dawn or dusk look on an installed system.
+  * aptosid-settings-kde: the login screen uses the wallpaper that fits
+    the screen.
+  * aptosid-settings-kde: menu buttons that still use the installer's
+    icon switch to Fred's.
+
+ -- Kel Modderman <kelvmod@gmail.com>  Thu, 24 Dec 2026 09:02:19 +1000
 
 aptosid-settings-desktop (1:20261223.2) unstable; urgency=medium
 
