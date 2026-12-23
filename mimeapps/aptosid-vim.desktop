@@ -1,0 +1,9 @@
+[Desktop Entry]
+# vim.desktop has Terminal=true, which xdg-open ignores
+Type=Application
+Name=Vim
+Icon=gvim
+Exec=x-terminal-emulator -e vim %F
+TryExec=vim
+Terminal=false
+NoDisplay=true

@@ -1,0 +1,31 @@
+#!/bin/sh
+# generate OUTDIR: write <desktop>-mimeapps.list for each desktop in "apps"
+set -e
+dir=$(dirname "$0")
+awk -v out="$1" -v known=" budgie gnome hyprland labwc lxde lxqt mate sway x-cinnamon xfce " '
+	function fail(why) { print FILENAME ":" FNR ": " why > "/dev/stderr"; bad = 1; exit }
+	FNR == 1 { n = 0 }
+	/^#/ || !NF { next }
+	/^\[/ {
+		gsub(/[][]/, "")
+		n = split($0, sect)
+		if (FILENAME ~ /apps$/) for (s = 1; s <= n; s++) if (!index(known, " " sect[s] " ")) fail("unknown desktop " sect[s])
+		next
+	}
+	!n { fail("before the first [header]") }
+	FILENAME ~ /types$/ { types[sect[1]] = types[sect[1]] " " $1; next }
+	{
+		if (NF < 3 || $2 != "=") fail("want: role = app")
+		if (!($1 in types)) fail("no types for " $1)
+		apps = ""
+		for (i = 3; i <= NF; i++) apps = apps $i ".desktop;"
+		m = split(types[$1], t)
+		for (s = 1; s <= n; s++) {
+			file = out "/" sect[s] "-mimeapps.list"
+			if (!(file in seen)) { seen[file]; print "[Default Applications]" > file }
+			print "\n# " $1 > file
+			for (i = 1; i <= m; i++) print t[i] "=" apps > file
+		}
+	}
+	END { exit bad }
+' "$dir/types" "$dir/apps"

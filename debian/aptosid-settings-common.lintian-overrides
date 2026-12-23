@@ -1,1 +1,3 @@
 aptosid-settings-common: no-manual-page [usr/bin/add-aptosid-desktop-icons]
+# only sway and Hyprland use it, kitty provides the terminal there
+aptosid-settings-common: desktop-command-not-in-package x-terminal-emulator [usr/share/applications/aptosid-vim.desktop]

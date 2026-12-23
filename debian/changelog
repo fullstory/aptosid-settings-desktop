@@ -48,6 +48,15 @@ aptosid-settings-desktop (1:20261223.1) UNRELEASED; urgency=medium
   * Drop unused settings: hyprlauncher, the manual and index.html
     desktop icons, Synaptics touchpad, dolphin and konversation
     leftovers.
+  * The default applications of all desktops but Plasma come from one
+    table, in mimeapps/. Each desktop uses the applications our images
+    have. Most lists named some which no image has.
+  * AVIF and HEIC photos open in the image viewer, not in GIMP. Keys and
+    certificates open in Seahorse again, their types were misspelt.
+  * sway, Hyprland: text files open in Vim, the volume control is
+    pulsemixer. Both suit the keyboard.
+  * Hyprland: add hyprsunset, SUPER + N switches the night light. Image
+    viewers are tiled like other windows.
 
  -- Kel Modderman <kelvmod@gmail.com>  Wed, 23 Dec 2026 14:00:53 +1000
 

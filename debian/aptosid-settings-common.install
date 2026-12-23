@@ -16,3 +16,4 @@ pastebin.d etc/xdg
 pcmanfm-qt etc/xdg
 zoitechat/colors.conf usr/share/aptosid-settings-common/zoitechat
 plymouth/watermark.png usr/share/plymouth/themes/spinner
+mimeapps/aptosid-vim.desktop usr/share/applications

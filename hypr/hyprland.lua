@@ -228,6 +228,7 @@ hl.bind(mainMod .. " + E",      hl.dsp.exec_cmd(fileManager),                  {
 hl.bind(mainMod .. " + R",      hl.dsp.exec_cmd(menu),                         { description = "application launcher" })
 hl.bind(mainMod .. " + SHIFT + V", hl.dsp.exec_cmd([[sh -c 'cliphist list | /usr/libexec/aptosid-wofi --dmenu | cliphist decode | wl-copy']]), { description = "clipboard history" })
 hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd("hyprpicker -a -f hex -n"), { description = "pick a colour (copied to clipboard)" })
+hl.bind(mainMod .. " + N",      hl.dsp.exec_cmd([[sh -c 'case $(hyprctl hyprsunset identity get) in true) hyprctl hyprsunset temperature 4000;; *) hyprctl hyprsunset identity;; esac']]), { description = "night light on or off" })
 hl.bind(mainMod .. " + P",      hl.dsp.window.pseudo(),                        { description = "toggle pseudo-tile (dwindle)" })
 hl.bind(mainMod .. " + J",      hl.dsp.layout("togglesplit"),                  { description = "toggle split direction (dwindle)" })
 hl.bind(mainMod .. " + F",      hl.dsp.window.fullscreen(),                    { description = "fullscreen" })
@@ -286,7 +287,6 @@ hl.window_rule({ match = { class = "^(io.calamares.calamares|[Cc]alamares)$" }, 
 hl.window_rule({ match = { class = "^(org.gnome.Calculator)$" }, float = true })
 hl.window_rule({ match = { class = "^([Qq]alculate-gtk)$" }, float = true })
 hl.window_rule({ match = { class = "^([Qq]alculate-qt)$" }, float = true })
-hl.window_rule({ match = { class = "^(eom|eog|org.gnome.Loupe|qpiv)$" }, float = true })
 hl.window_rule({ match = { class = "^(nm-tray|nm-applet|nm-connection-editor|blueman-manager)$" }, float = true })
 
 hl.window_rule({ match = { class = "^(nwg-look|qt5ct|qt6ct)$" }, float = true })

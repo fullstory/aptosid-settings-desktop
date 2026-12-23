@@ -1,0 +1,113 @@
+# The app for each role, per desktop. The first one is in the desktop's full
+# image, the others are fallbacks. A type without a line here opens in any
+# installed app which knows it.
+
+[budgie gnome hyprland labwc lxde lxqt mate sway x-cinnamon xfce]
+web = aptosid-xdg-browser-launcher
+
+[budgie gnome lxde lxqt mate x-cinnamon xfce]
+writer = libreoffice-writer
+calc = libreoffice-calc
+impress = libreoffice-impress
+draw = libreoffice-draw
+math = libreoffice-math
+
+[budgie gnome mate x-cinnamon xfce]
+artwork = gimp
+keys = org.gnome.seahorse.Application
+
+[gnome]
+folder = org.gnome.Nautilus
+archive = org.gnome.FileRoller
+deb = org.gnome.FileRoller
+picture = org.gnome.Loupe
+media = io.github.celluloid_player.Celluloid
+pdf = org.gnome.Papers
+djvu = org.gnome.Papers
+comic = org.gnome.Papers
+text = org.gnome.TextEditor
+font = org.gnome.font-viewer
+help = org.gnome.Yelp
+burn = brasero
+torrent = transmission-gtk
+
+[budgie x-cinnamon]
+folder = nemo
+archive = org.gnome.FileRoller
+media = io.github.celluloid_player.Celluloid
+text = org.gnome.gedit
+burn = brasero
+
+[budgie]
+deb = org.gnome.FileRoller
+picture = eom
+font = org.gnome.font-viewer
+
+[x-cinnamon]
+deb = gdebi
+picture = org.gnome.eog
+torrent = transmission-gtk
+
+[mate]
+folder = caja-folder-handler
+archive = engrampa
+deb = engrampa
+picture = eom
+media = org.xfce.Parole
+text = pluma
+help = org.gnome.Yelp
+
+[xfce]
+folder = thunar
+archive = xarchiver
+deb = xarchiver
+picture = org.xfce.ristretto
+media = org.xfce.Parole
+text = org.xfce.mousepad
+burn = xfburn
+torrent = transmission-gtk
+
+[lxde]
+folder = pcmanfm
+archive = xarchiver
+deb = xarchiver
+picture = gpicview
+media = org.xfce.Parole
+pdf = mupdf
+xps = mupdf
+text = org.xfce.mousepad
+
+[lxqt]
+folder = pcmanfm-qt
+archive = lxqt-archiver
+deb = lxqt-archiver
+picture = lximage-qt
+media = mpv
+pdf = qpdfview
+postscript = qpdfview
+djvu = qpdfview
+text = featherpad
+torrent = transmission-qt
+
+[hyprland labwc sway]
+folder = thunar
+archive = xarchiver
+deb = xarchiver
+media = mpv
+font = com.github.FontManager.FontViewer
+
+[hyprland sway]
+picture = pqiv
+pdf = org.pwmt.zathura
+text = aptosid-vim org.xfce.mousepad
+
+[labwc]
+picture = org.xfce.ristretto
+text = org.xfce.mousepad
+
+[budgie labwc mate x-cinnamon xfce]
+pdf = atril
+postscript = atril
+djvu = atril
+comic = atril
+xps = atril
