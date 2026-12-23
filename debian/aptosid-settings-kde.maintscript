@@ -1,1 +1,2 @@
 rm_conffile /etc/xdg/mimeapps.list
+rm_conffile /etc/sddm.conf.d/aptosid.conf

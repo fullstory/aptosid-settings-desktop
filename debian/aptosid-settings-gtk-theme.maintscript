@@ -1,1 +1,5 @@
+rm_conffile /etc/X11/Xsession.d/99aptosid-settings-gtk-theme
+rm_conffile /etc/environment.d/aptosid-settings-gtk-theme.conf
 rm_conffile /etc/xdg/gtk-2.0/gtkrc
+rm_conffile /etc/xdg/gtk-3.0/settings.ini
+rm_conffile /etc/xdg/gtk-4.0/settings.ini

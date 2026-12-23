@@ -12,6 +12,8 @@ Vcs-Browser: https://github.com/fullstory/aptosid-settings-desktop
 Package: aptosid-settings-common
 Depends: ${misc:Depends}
 Provides: desktop-base
+Breaks: aptosid-settings-gtk-theme (<< 1:20261223.1~),
+ aptosid-settings-qt-style (<< 1:20261223.1~)
 Recommends: mint-y-icons,
  pastebinit,
  uwsm
@@ -33,45 +35,39 @@ Description: aptosid desktop system-information panel
  network, drives and a memory/uptime line.
 
 Package: aptosid-settings-qt-style
-Breaks: aptosid-settings-qt-gtk (<< 20250301.2)
-Replaces: aptosid-settings-qt-gtk (<< 20250301.2)
+Section: oldlibs
 Depends: ${misc:Depends},
- qt6-style-kvantum
+ qt6-gtk-platformtheme
 Architecture: all
-Description: aptosid qt-gtk style configuration
- Sets the QT_STYLE_OVERRIDE=kvantum environment variable to enable
- Kvantum styling of QT applications so they fit into a Gtk-centric
- desktop environment.
+Description: transitional package, safe to remove
+ QT_STYLE_OVERRIDE is no longer set: it kept Qt applications dark when
+ a light theme was chosen. qt6-gtk-platformtheme makes them follow the
+ desktop's theme instead.
  .
- Configuration files:
-    /etc/Xsession.d/99aptosid-settings-qt-style
-    /etc/environment.d/aptosid-settings-qt-style.conf
+ This empty package removes the old files from /etc.
 
 Package: aptosid-settings-gtk-theme
-Breaks: aptosid-settings-qt-gtk (<< 20250301.2)
-Replaces: aptosid-settings-qt-gtk (<< 20250301.2)
+Section: oldlibs
 Depends: ${misc:Depends}
-Recommends: gnome-themes-extra
 Architecture: all
-Description: aptosid gtk theme default settings
- Sets the GTK_THEME=Adwaita:dark environment variable to enable
- dark styling of GTK applications so they fit into a Qt-centric
- desktop environment.
+Description: transitional package, safe to remove
+ GTK_THEME is no longer set: it broke libadwaita applications and kept
+ users from choosing another theme. The settings package of each desktop
+ now makes dark the default instead.
  .
- Configuration files:
-    /etc/Xsession.d/99aptosid-settings-gtk-theme
-    /etc/environment.d/aptosid-settings-gtk-theme.conf
+ This empty package removes the old files from /etc.
 
 Package: aptosid-settings-budgie
 Depends: ${misc:Depends},
  aptosid-art-wallpaper-psamathe,
- aptosid-settings-common
-Recommends: xdg-browser-launcher,
- aptosid-settings-qt-style,
+ aptosid-settings-common,
  gnome-themes-extra,
+ xdg-desktop-portal-gtk
+Recommends: xdg-browser-launcher,
  bibata-cursor-theme,
  fonts-noto,
- mint-y-icons
+ mint-y-icons,
+ qt6-gtk-platformtheme
 Architecture: all
 Description: provide default Budgie settings for aptosid
  Provides default settings for appearance and applications of the Budgie
@@ -84,12 +80,13 @@ Description: provide default Budgie settings for aptosid
 Package: aptosid-settings-cinnamon
 Depends: ${misc:Depends},
  aptosid-art-wallpaper-psamathe,
- aptosid-settings-common
-Recommends: aptosid-settings-qt-style,
- bibata-cursor-theme,
- fonts-noto,
+ aptosid-settings-common,
  gnome-themes-extra,
+ xdg-desktop-portal-gtk
+Recommends: bibata-cursor-theme,
+ fonts-noto,
  mint-y-icons,
+ qt6-gtk-platformtheme,
  xdg-browser-launcher
 Architecture: all
 Description: provide default Cinnamon settings for aptosid
@@ -104,11 +101,11 @@ Package: aptosid-settings-gnome
 Depends: ${misc:Depends},
  aptosid-art-wallpaper-psamathe,
  aptosid-settings-common
-Recommends: aptosid-settings-qt-style,
- bibata-cursor-theme,
+Recommends: bibata-cursor-theme,
  fonts-noto,
  gnome-themes-extra,
  mint-y-icons,
+ qt6-gtk-platformtheme,
  xdg-browser-launcher
 Architecture: all
 Description: provide default Gnome settings for aptosid
@@ -122,17 +119,18 @@ Description: provide default Gnome settings for aptosid
 Package: aptosid-settings-hyprland
 Depends: ${misc:Depends},
  aptosid-art-wallpaper-psamathe,
- aptosid-settings-common,
+ aptosid-settings-common (>= ${source:Version}),
  gawk,
- jq
-Recommends: aptosid-settings-qt-style,
- bibata-cursor-theme,
+ gnome-themes-extra,
+ jq,
+ libglib2.0-bin,
+ xdg-desktop-portal-gtk
+Recommends: bibata-cursor-theme,
  brightnessctl,
  cliphist,
  file-roller,
  fonts-font-awesome,
  fonts-noto,
- gnome-themes-extra,
  grim,
  hypridle,
  hyprlock,
@@ -144,6 +142,7 @@ Recommends: aptosid-settings-qt-style,
  mako-notifier,
  mint-y-icons,
  playerctl,
+ qt6-gtk-platformtheme,
  slurp,
  swappy,
  thunar,
@@ -167,7 +166,10 @@ Depends: ${misc:Depends},
  aptosid-art-ksplash-psamathe,
  aptosid-art-wallpaper-psamathe (>= 20261222.1~),
  aptosid-settings-common,
- kwin-wayland
+ breeze-gtk-theme,
+ kde-config-gtk-style,
+ kwin-wayland,
+ xdg-desktop-portal-gtk
 Recommends: xdg-browser-launcher,
  fonts-noto
 Architecture: all
@@ -248,14 +250,15 @@ Package: aptosid-settings-labwc
 Depends: ${misc:Depends},
  aptosid-art-wallpaper-psamathe,
  aptosid-openbox-theme-kaunas,
- aptosid-settings-common
-Recommends: aptosid-settings-qt-style,
- bibata-cursor-theme,
+ aptosid-settings-common (>= ${source:Version}),
+ gnome-themes-extra,
+ libglib2.0-bin,
+ xdg-desktop-portal-gtk
+Recommends: bibata-cursor-theme,
  brightnessctl,
  file-roller,
  fonts-font-awesome,
  fonts-noto,
- gnome-themes-extra,
  grim,
  gtklock,
  kanshi,
@@ -264,6 +267,7 @@ Recommends: aptosid-settings-qt-style,
  mint-y-icons,
  network-manager-applet,
  playerctl,
+ qt6-gtk-platformtheme,
  slurp,
  swaybg,
  swayidle,
@@ -295,11 +299,13 @@ Package: aptosid-settings-lxde
 Depends: ${misc:Depends},
  aptosid-art-wallpaper-psamathe,
  aptosid-openbox-theme-kaunas,
- aptosid-settings-common
-Recommends: aptosid-settings-qt-style,
- bibata-cursor-theme,
+ aptosid-settings-common,
  gnome-themes-extra,
+ libglib2.0-bin,
+ xdg-desktop-portal-gtk
+Recommends: bibata-cursor-theme,
  mint-y-icons,
+ qt6-gtk-platformtheme,
  xdg-browser-launcher
 Architecture: all
 Description: provide default LXDE settings for aptosid
@@ -314,9 +320,10 @@ Package: aptosid-settings-lxqt
 Depends: ${misc:Depends},
  aptosid-art-wallpaper-psamathe,
  aptosid-settings-common,
- gvfs
-Recommends: aptosid-settings-qt-style,
- bibata-cursor-theme,
+ gnome-themes-extra,
+ gvfs,
+ xdg-desktop-portal-gtk
+Recommends: bibata-cursor-theme,
  mint-y-icons,
  xdg-browser-launcher
 Provides: lxqt-branding-debian
@@ -336,13 +343,14 @@ Description: provide default LXQt settings for aptosid
 Package: aptosid-settings-mate
 Depends: ${misc:Depends},
  aptosid-art-wallpaper-psamathe,
- aptosid-settings-common
-Recommends: aptosid-settings-qt-style,
- bibata-cursor-theme,
- fonts-noto,
+ aptosid-settings-common,
  gnome-themes-extra,
+ xdg-desktop-portal-gtk
+Recommends: bibata-cursor-theme,
+ fonts-noto,
  mate-themes,
  mint-y-icons,
+ qt6-gtk-platformtheme,
  xdg-browser-launcher
 Architecture: all
 Description: provide default MATE settings for aptosid
@@ -356,15 +364,16 @@ Description: provide default MATE settings for aptosid
 Package: aptosid-settings-sway
 Depends: ${misc:Depends},
  aptosid-art-wallpaper-psamathe,
- aptosid-settings-common
-Recommends: aptosid-settings-qt-style,
- bibata-cursor-theme,
+ aptosid-settings-common (>= ${source:Version}),
+ gnome-themes-extra,
+ libglib2.0-bin,
+ xdg-desktop-portal-gtk
+Recommends: bibata-cursor-theme,
  brightnessctl,
  cliphist,
  file-roller,
  fonts-font-awesome,
  fonts-noto,
- gnome-themes-extra,
  grim,
  gtklock,
  hyprpicker,
@@ -374,6 +383,7 @@ Recommends: aptosid-settings-qt-style,
  mint-y-icons,
  network-manager-applet,
  playerctl,
+ qt6-gtk-platformtheme,
  slurp,
  swappy,
  swayidle,
@@ -397,12 +407,14 @@ Package: aptosid-settings-xfce
 Depends: ${misc:Depends},
  aptosid-art-wallpaper-psamathe,
  aptosid-settings-common,
- gvfs
-Recommends: aptosid-settings-qt-style,
- bibata-cursor-theme,
- fonts-noto,
  gnome-themes-extra,
+ gvfs,
+ libglib2.0-bin,
+ xdg-desktop-portal-gtk
+Recommends: bibata-cursor-theme,
+ fonts-noto,
  mint-y-icons,
+ qt6-gtk-platformtheme,
  xdg-browser-launcher
 Architecture: all
 Description: provide default Xfce settings for aptosid

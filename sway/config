@@ -26,7 +26,7 @@ set $right l
 # Your preferred terminal emulator
 set $term kitty
 # Your preferred application launcher
-set $menu /usr/libexec/aptosid-wofi sway --show drun
+set $menu /usr/libexec/aptosid-wofi --show drun
 # Your preferred file manager
 set $fm thunar
 # Cursor theme
@@ -257,7 +257,7 @@ bindsym $mod+r mode "resize"
     # Lock the screen ($mod+l is focus-right, so lock is Ctrl+l)
     bindsym $mod+Ctrl+l exec loginctl lock-session
     # Clipboard history (cliphist + wofi)
-    bindsym $mod+Shift+v exec cliphist list | /usr/libexec/aptosid-wofi sway --dmenu | cliphist decode | wl-copy
+    bindsym $mod+Shift+v exec cliphist list | /usr/libexec/aptosid-wofi --dmenu | cliphist decode | wl-copy
     # Pick a colour (copied to clipboard)
     bindsym $mod+p exec hyprpicker -a -f hex -n
 

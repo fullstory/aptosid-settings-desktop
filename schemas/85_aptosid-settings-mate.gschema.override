@@ -1,3 +1,6 @@
+[org.gnome.desktop.interface:MATE]
+color-scheme='prefer-dark'
+
 [org.mate.background]
 picture-filename='/usr/share/wallpapers/aptosid-psamathe.png'
 picture-options='zoom'
@@ -15,7 +18,7 @@ monospace-font-name='Noto Mono 12'
 font-name='Noto Sans 12'
 document-font-name='Noto Sans 12'
 icon-theme='Mint-Y-Yaru'
-gtk-theme='BlackMATE'
+gtk-theme='Adwaita-dark'
 
 [org.mate.peripherals-mouse]
 cursor-theme='Bibata-Modern-Ice'

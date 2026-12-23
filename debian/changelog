@@ -29,8 +29,27 @@ aptosid-settings-desktop (1:20261223.1) UNRELEASED; urgency=medium
   * labwc, lxqt: GTK 4 windows have minimize and maximize buttons too,
     not only close.
   * lxde: recommend bibata-cursor-theme, the cursor theme we set.
+  * GTK_THEME is no longer set. It broke libadwaita applications and
+    kept users from choosing a light theme. Dark is now only the default
+    of each desktop.
+  * Qt applications follow the desktop's theme, dark or light, through
+    qt6-gtk-platformtheme. Kvantum kept them dark.
+  * The gtk-theme and qt-style packages are empty now and remove their
+    old files from /etc.
+  * kde: GTK applications look like Plasma. Depend on what this needs,
+    breeze-gtk-theme, kde-config-gtk-style and xdg-desktop-portal-gtk.
+  * kde: move the sddm settings from /etc to /usr/lib/sddm.
+  * lxqt: GTK applications are dark by default in the X11 session too.
+  * sway, labwc, Hyprland, lxde: depend on libglib2.0-bin. Its gsettings
+    command changes the theme.
+  * sway, labwc, Hyprland: share one wofi configuration.
+  * lxde: drop our copy of the openbox settings, Debian's have more
+    shortcuts.
+  * Drop unused settings: hyprlauncher, the manual and index.html
+    desktop icons, Synaptics touchpad, dolphin and konversation
+    leftovers.
 
- -- Kel Modderman <kelvmod@gmail.com>  Wed, 23 Dec 2026 10:14:56 +1000
+ -- Kel Modderman <kelvmod@gmail.com>  Wed, 23 Dec 2026 14:00:53 +1000
 
 aptosid-settings-desktop (1:20261222.1) unstable; urgency=medium
 

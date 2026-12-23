@@ -30,7 +30,7 @@ hl.monitor({
 -- Set programs that you use
 local terminal    = "kitty"
 local fileManager = "thunar"
-local menu        = "/usr/libexec/aptosid-wofi hyprland --show drun"
+local menu        = "/usr/libexec/aptosid-wofi --show drun"
 local locker      = "loginctl lock-session"  -- hypridle draws hyprlock
 
 
@@ -61,7 +61,6 @@ end)
 -- the systemd-managed session). They are provided instead by:
 --   /etc/xdg/uwsm/env          - xcursor + GDK/Qt toolkit vars (uwsm sessions)
 --   /etc/xdg/uwsm/env-hyprland - HYPR* / hyprcursor vars (Hyprland session)
---   /etc/environment.d/*.conf  - GTK_THEME, QT_STYLE_OVERRIDE (whole session)
 -- uwsm also sets the XDG_* variables automatically.
 
 
@@ -227,7 +226,7 @@ hl.bind(mainMod .. " + M",      hl.dsp.exec_cmd("hyprshutdown"),               {
 hl.bind(mainMod .. " + Escape", hl.dsp.exec_cmd("wlogout"),                    { description = "power menu" })
 hl.bind(mainMod .. " + E",      hl.dsp.exec_cmd(fileManager),                  { description = "file manager" })
 hl.bind(mainMod .. " + R",      hl.dsp.exec_cmd(menu),                         { description = "application launcher" })
-hl.bind(mainMod .. " + SHIFT + V", hl.dsp.exec_cmd([[sh -c 'cliphist list | /usr/libexec/aptosid-wofi hyprland --dmenu | cliphist decode | wl-copy']]), { description = "clipboard history" })
+hl.bind(mainMod .. " + SHIFT + V", hl.dsp.exec_cmd([[sh -c 'cliphist list | /usr/libexec/aptosid-wofi --dmenu | cliphist decode | wl-copy']]), { description = "clipboard history" })
 hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd("hyprpicker -a -f hex -n"), { description = "pick a colour (copied to clipboard)" })
 hl.bind(mainMod .. " + P",      hl.dsp.window.pseudo(),                        { description = "toggle pseudo-tile (dwindle)" })
 hl.bind(mainMod .. " + J",      hl.dsp.layout("togglesplit"),                  { description = "toggle split direction (dwindle)" })
@@ -281,7 +280,6 @@ hl.window_rule({ match = { class = "([Tt]hunar)", title = "(Confirm to replace f
 hl.window_rule({ match = { class = "^(pavucontrol|pavucontrol-qt|org.pulseaudio.pavucontrol|com.saivert.pwvucontrol)$" }, center = true, float = true })
 
 hl.window_rule({ match = { class = "^(hyprpolkitagent)$" }, float = true, center = true })
-hl.window_rule({ match = { class = "^(hyprlauncher)$" }, float = true, center = true })
 hl.window_rule({ match = { class = "(xdg-desktop-portal-hyprland|xdg-desktop-portal-gtk|xdg-desktop-portal-kde)" }, float = true })
 
 hl.window_rule({ match = { class = "^(io.calamares.calamares|[Cc]alamares)$" }, float = true, center = true })
@@ -292,11 +290,9 @@ hl.window_rule({ match = { class = "^(eom|eog|org.gnome.Loupe|qpiv)$" }, float =
 hl.window_rule({ match = { class = "^(nm-tray|nm-applet|nm-connection-editor|blueman-manager)$" }, float = true })
 
 hl.window_rule({ match = { class = "^(nwg-look|qt5ct|qt6ct)$" }, float = true })
-hl.window_rule({ match = { title = "(Kvantum Manager)" }, float = true })
 
 hl.window_rule({ match = { class = "^(Alacritty|kitty)$" }, opacity = "0.8 0.7" })
 hl.window_rule({ match = { class = "^([Tt]hunar|org.gnome.Nautilus)$" }, opacity = "0.9 0.8" })
 hl.window_rule({ match = { class = "^(pcmanfm|dolphin)$" }, opacity = "0.9 0.8" })
 hl.window_rule({ match = { class = "^(gedit|org.gnome.TextEditor|mousepad|pluma|featherpad|kate)$" }, opacity = "0.8 0.7" })
 hl.window_rule({ match = { class = "^(nwg-look|qt5ct|qt6ct)$" }, opacity = "0.9 0.8" })
-hl.window_rule({ match = { title = "(Kvantum Manager)" }, opacity = "0.9 0.8" })

@@ -1,0 +1,6 @@
+#!/bin/sh
+set -e
+
+#DEBHELPER#
+
+[ "$1" != configure ] || rmdir --ignore-fail-on-non-empty /etc/xdg/Kvantum 2>/dev/null || :

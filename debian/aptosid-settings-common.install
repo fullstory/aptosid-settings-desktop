@@ -5,6 +5,7 @@ greetd/gtkgreet.css etc/greetd
 libexec/aptosid-waybar usr/libexec
 libexec/aptosid-wofi usr/libexec
 xdg/mimeapps.list etc/xdg
+wofi usr/share/aptosid-settings-common
 gtklock etc/xdg
 kitty etc/xdg
 uwsm/env etc/xdg/uwsm

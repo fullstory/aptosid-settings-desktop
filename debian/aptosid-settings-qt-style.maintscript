@@ -1,2 +1,5 @@
+rm_conffile /etc/X11/Xsession.d/99aptosid-settings-qt-style
 rm_conffile /etc/Xsession.d/99aptosid-settings-qt-gtk
 rm_conffile /etc/environment.d/aptosid-settings-qt-gtk.conf
+rm_conffile /etc/environment.d/aptosid-settings-qt-style.conf
+rm_conffile /etc/xdg/Kvantum/kvantum.kvconfig

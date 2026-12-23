@@ -1,2 +1,5 @@
+[org.gnome.desktop.interface]
+color-scheme='prefer-dark'
+
 [x.dm.slick-greeter]
 background='/usr/share/wallpapers/aptosid-psamathe.png'
