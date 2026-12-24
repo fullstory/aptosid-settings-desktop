@@ -10,6 +10,8 @@ aptosid-settings-desktop (1:20261224.1) UNRELEASED; urgency=medium
     the screen.
   * aptosid-settings-kde: menu buttons that still use the installer's
     icon switch to Fred's.
+  * kodi-session-aptosid: don't kill Kodi 30 seconds after it restarts
+    itself. If it hangs on a later shutdown, that one gets killed too.
 
  -- Kel Modderman <kelvmod@gmail.com>  Thu, 24 Dec 2026 09:02:19 +1000
 
