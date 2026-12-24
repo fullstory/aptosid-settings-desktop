@@ -1,9 +1,5 @@
-aptosid-settings-desktop (1:20261224.1) UNRELEASED; urgency=medium
+aptosid-settings-desktop (1:20261224.1) unstable; urgency=medium
 
-  [ Stefan Lippers-Hollmann ]
-  * NOT RELEASED YET
-
-  [ Kel Modderman ]
   * aptosid-settings-kde: new example script psamathe.sh, it sets the
     dawn or dusk look on an installed system.
   * aptosid-settings-kde: the login screen uses the wallpaper that fits
