@@ -21,7 +21,7 @@ jobs:
       artifact-metadata: write
     with:
       ref: refs/tags/${{ inputs.tag || github.ref_name }}
-      # piuparts installs aptosid-art packages from kel-mo/apt; waydroid leaves files after purge (known)
+      # piuparts installs aptosid-art packages from kel-mo/apt
       dev-repo: true
 
   release:

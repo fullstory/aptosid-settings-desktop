@@ -244,19 +244,6 @@ Description: web browser (cage) Wayland session for aptosid
  it. Pick the browser by installing firefox-esr, firefox or chromium; the
  session follows the x-www-browser alternative.
 
-Package: waydroid-kiosk-aptosid
-Depends: ${misc:Depends},
- cage-kiosk-aptosid,
- waydroid
-Architecture: all
-Description: Waydroid kiosk (cage) Wayland session for aptosid
- A full-screen "appliance" Wayland session that runs Waydroid (Android in a
- container) inside the cage kiosk compositor, launched through uwsm so it runs
- as a proper systemd/XDG session.
- .
- Waydroid additionally needs a one-time "waydroid init" and the binder kernel
- modules present at runtime.
-
 Package: aptosid-settings-labwc
 Depends: ${misc:Depends},
  aptosid-art-wallpaper-psamathe,
