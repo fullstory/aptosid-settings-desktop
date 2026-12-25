@@ -99,6 +99,9 @@ font = com.github.FontManager.FontViewer
 [hyprland sway]
 picture = pqiv
 pdf = org.pwmt.zathura
+postscript = org.pwmt.zathura
+djvu = org.pwmt.zathura
+comic = org.pwmt.zathura
 text = aptosid-vim org.xfce.mousepad
 
 [labwc]
