@@ -1,0 +1,6 @@
+minimal-installer/*.desktop usr/share/wayland-sessions
+minimal-installer/labwc usr/share/aptosid-settings-minimal-installer
+minimal-installer/session usr/share/aptosid-settings-minimal-installer
+minimal-installer/waybar usr/share/aptosid-settings-minimal-installer
+minimal-installer/wofi usr/share/aptosid-settings-minimal-installer
+schemas/*_minimal-installer-aptosid.gschema.override usr/share/glib-2.0/schemas

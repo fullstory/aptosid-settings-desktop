@@ -244,6 +244,32 @@ Description: web browser (cage) Wayland session for aptosid
  it. Pick the browser by installing firefox-esr, firefox or chromium; the
  session follows the x-www-browser alternative.
 
+Package: minimal-installer-aptosid
+Depends: ${misc:Depends},
+ aptosid-art-wallpaper-psamathe,
+ aptosid-openbox-theme-kaunas,
+ aptosid-settings-common (>= ${source:Version}),
+ brightnessctl,
+ calamares-settings-aptosid,
+ fonts-font-awesome,
+ fonts-noto-core,
+ foot | x-terminal-emulator,
+ gsettings-desktop-schemas,
+ labwc,
+ mate-polkit-bin | polkit-1-auth-agent,
+ network-manager-applet,
+ qt6-gtk-platformtheme,
+ qt6-wayland,
+ swaybg,
+ uwsm,
+ waybar,
+ wofi
+Architecture: all
+Description: installer-only Wayland session for aptosid
+ A labwc session that runs nothing but the Calamares installer, for a
+ medium made only to install from. Its bar has a network menu, a clock and
+ a power button, and closing the installer brings up a menu.
+
 Package: aptosid-settings-labwc
 Depends: ${misc:Depends},
  aptosid-art-wallpaper-psamathe,

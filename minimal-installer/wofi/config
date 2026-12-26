@@ -1,0 +1,9 @@
+normal_window=true
+width=300
+hide_search=true
+hide_scroll=true
+halign=fill
+content_halign=center
+single_click=true
+cache_file=/dev/null
+lines=4

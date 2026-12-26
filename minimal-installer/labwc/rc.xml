@@ -1,0 +1,48 @@
+<labwc_config>
+  <theme>
+    <name>Kaunas</name>
+    <font>
+      <name>sans</name>
+      <size>12</size>
+    </font>
+  </theme>
+
+  <placement>
+    <policy>center</policy>
+  </placement>
+
+  <desktops number="1" />
+
+  <keyboard>
+    <keybind key="A-Tab"><action name="NextWindow" /></keybind>
+    <keybind key="XF86MonBrightnessUp"><action name="Execute" command="brightnessctl set 5%+" /></keybind>
+    <keybind key="XF86MonBrightnessDown"><action name="Execute" command="brightnessctl set 5%-" /></keybind>
+  </keyboard>
+
+  <mouse>
+    <default />
+    <context name="Root">
+      <mousebind button="Left" action="Press"><action name="None" /></mousebind>
+      <mousebind button="Middle" action="Press"><action name="None" /></mousebind>
+      <mousebind button="Right" action="Press"><action name="None" /></mousebind>
+    </context>
+  </mouse>
+
+  <!-- the installer fills the screen, its dialogs do not -->
+  <windowRules>
+    <windowRule identifier="io.calamares.calamares" matchOnce="true" serverDecoration="no">
+      <action name="Maximize" />
+    </windowRule>
+    <windowRule identifier="wofi" serverDecoration="no" />
+  </windowRules>
+
+  <libinput>
+    <device category="touchpad">
+      <naturalScroll>yes</naturalScroll>
+      <tap>yes</tap>
+      <tapAndDrag>yes</tapAndDrag>
+      <scrollMethod>twofinger</scrollMethod>
+      <disableWhileTyping>yes</disableWhileTyping>
+    </device>
+  </libinput>
+</labwc_config>

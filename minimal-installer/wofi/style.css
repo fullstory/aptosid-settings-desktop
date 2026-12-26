@@ -1,0 +1,26 @@
+/* the installer's sidebar: its logo, colours and highlight */
+window {
+    background-color: #2b1630;
+    border: 1px solid #3b1e3f;
+    color: #f3d9a6;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 21px;
+}
+
+#outer-box {
+    min-height: 176px;
+    padding: 96px 0 12px;
+    background: url("/etc/calamares/branding/aptosid/aptosid-icon.png") no-repeat center 12px;
+    background-size: 76px 76px;
+}
+
+#entry { padding: 7px 0; }
+
+#entry:selected {
+    background-color: #f6c48a;
+    outline: none;
+}
+
+#text { color: #f3d9a6; }
+#entry:selected #text,
+#text:selected { color: #2b1630; }

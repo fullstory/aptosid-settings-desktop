@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Installer (uwsm-managed)
+Comment=The aptosid installer on its own, with a network menu
+Exec=uwsm start -e -D minimal-installer:labwc:wlroots minimal-installer.desktop
+TryExec=uwsm
+DesktopNames=minimal-installer;labwc;wlroots
+Type=Application

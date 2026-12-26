@@ -1,0 +1,67 @@
+/* the labwc bar's colours, "Psamathe" */
+@define-color bg        #1f1024;
+@define-color bg-hi     #3b1e3f;
+@define-color fg        #fff4e6;
+@define-color amber     #f2b766;
+@define-color sand      #ffd08a;
+@define-color coral     #ff5c3e;
+
+* {
+    font-family: "Font Awesome 7 Free", "Font Awesome 6 Free", "Noto Sans", sans-serif;
+    font-size: 14px;
+    padding: 0;
+    margin: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+    color: @fg;
+}
+
+#battery,
+#tray,
+#clock,
+#custom-power {
+    background-color: alpha(@bg, 0.8);
+    border: 1px solid @bg-hi;
+    border-radius: 10px;
+    margin: 4px 0;
+    padding: 0 10px;
+}
+
+#clock {
+    color: @amber;
+    font-weight: bold;
+}
+
+#custom-power {
+    color: @coral;
+}
+
+#custom-power:hover {
+    background-color: @bg-hi;
+}
+
+#battery.warning {
+    color: @sand;
+}
+
+#battery.critical:not(.charging) {
+    color: @coral;
+}
+
+menu {
+    background-color: @bg;
+    border: 1px solid @bg-hi;
+}
+
+menuitem {
+    color: @fg;
+    padding: 6px 14px;
+}
+
+menuitem:hover {
+    background-color: @amber;
+    color: @bg;
+}

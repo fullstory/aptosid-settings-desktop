@@ -1,0 +1,3 @@
+#!/bin/sh
+swaybg -m fill -i /usr/share/wallpapers/aptosid-psamathe.png >/dev/null 2>&1 &
+/usr/share/aptosid-settings-minimal-installer/session >/dev/null 2>&1 &

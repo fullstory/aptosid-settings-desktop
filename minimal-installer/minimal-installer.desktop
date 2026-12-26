@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Installer
+Comment=The aptosid installer on its own, with a network menu
+Exec=labwc -C /usr/share/aptosid-settings-minimal-installer/labwc
+DesktopNames=minimal-installer;labwc;wlroots
+Type=Application
+NoDisplay=true

@@ -1,0 +1,14 @@
+#!/bin/sh
+# the installer, and a menu whenever it closes
+wofi=/usr/share/aptosid-settings-minimal-installer/wofi
+/usr/libexec/calamares-install-aptosid
+while :; do
+	case "$(printf '%s\n' 'Install aptosid' Terminal Restart 'Shut down' |
+		wofi --dmenu --conf "${wofi}/config" --style "${wofi}/style.css")" in
+	Install*) /usr/libexec/calamares-install-aptosid ;;
+	Terminal) x-terminal-emulator ;;
+	Restart) systemctl reboot && exit ;;
+	Shut*) systemctl poweroff && exit ;;
+	esac
+	sleep 1
+done

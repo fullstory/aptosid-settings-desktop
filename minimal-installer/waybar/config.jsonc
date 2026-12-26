@@ -1,0 +1,42 @@
+// -*- mode: jsonc -*-
+{
+    "layer": "top",
+    "position": "top",
+    "height": 32,
+    "spacing": 6,
+    "margin-left": 6,
+    "margin-right": 6,
+    "modules-right": [
+        "battery",
+        "tray",
+        "clock",
+        "custom/power"
+    ],
+    "tray": {
+        "icon-size": 18,
+        "spacing": 10
+    },
+    "battery": {
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{capacity}% {icon}",
+        "format-charging": "{capacity}% ",
+        "format-plugged": "{capacity}% ",
+        "format-icons": ["", "", "", "", ""]
+    },
+    "clock": {
+        "tooltip": false
+    },
+    "custom/power": {
+        "format": "⏻",
+        "tooltip": false,
+        "menu": "on-click",
+        "menu-file": "/usr/share/aptosid-settings-minimal-installer/waybar/power.xml",
+        "menu-actions": {
+            "reboot": "systemctl reboot",
+            "poweroff": "systemctl poweroff"
+        }
+    }
+}
