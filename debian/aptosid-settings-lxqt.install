@@ -7,3 +7,5 @@ schemas/*_aptosid-settings-lxqt.gschema.override usr/share/glib-2.0/schemas
 xdg/lxqt-mimeapps.list etc/xdg
 lxqt/gtk/settings.ini usr/share/gtk-3.0
 lxqt/gtk/settings.ini usr/share/gtk-4.0
+tmpfiles.d/aptosid-settings-lxqt.conf usr/lib/tmpfiles.d
+systemd/system/sddm.service.d/aptosid-settings-lxqt.conf usr/lib/systemd/system/sddm.service.d

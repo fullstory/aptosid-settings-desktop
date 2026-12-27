@@ -8,6 +8,10 @@ aptosid-settings-desktop (1:20261227.1) UNRELEASED; urgency=medium
     no longer does.
   * minimal-installer-aptosid: new package, a session for an installer-
     only image: the installer, a network menu and an exit menu.
+  * aptosid-settings-lxqt: sddm offers LXQt for the first login, not
+    labwc.
+  * aptosid-settings-lxqt: sddm waits for the boot splash to quit, it
+    could stay black.
 
  -- Kel Modderman <kelvmod@gmail.com>  Sun, 27 Dec 2026 00:23:38 +1000
 
