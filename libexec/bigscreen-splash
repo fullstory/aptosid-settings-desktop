@@ -1,0 +1,24 @@
+#!/bin/sh
+# Bigscreen's look brings its own splash, aptosid's takes its place. The user's
+# choice in ~/.config/ksplashrc still wins.
+
+defaults="${XDG_CONFIG_HOME:-${HOME}/.config}/kdedefaults/ksplashrc"
+
+[ "$(kreadconfig6 --file "${defaults}" --group KSplash --key Theme)" = org.kde.plasma.bigscreen ] ||
+	exit 0
+
+# the system's look, those in the home are Bigscreen's
+lnf=""
+IFS=:
+for dir in ${XDG_CONFIG_DIRS:-/etc/xdg}; do
+	case "${dir}" in
+	"${HOME}"/*) continue ;;
+	esac
+	lnf=$(kreadconfig6 --file "${dir}/kdeglobals" --group KDE --key LookAndFeelPackage)
+	[ -z "${lnf}" ] || break
+done
+
+splash=$(kreadconfig6 --file "/usr/share/plasma/look-and-feel/${lnf}/contents/defaults" \
+	--group ksplashrc --group KSplash --key Theme)
+[ -z "${splash}" ] ||
+	kwriteconfig6 --file "${defaults}" --group KSplash --key Theme "${splash}"

@@ -8,4 +8,6 @@ sddm.conf.d/aptosid.conf usr/lib/sddm/sddm.conf.d
 plasma usr/share
 color-schemes usr/share
 plasmalogin.conf.d usr/lib/plasmalogin
+libexec/bigscreen-splash usr/libexec/aptosid-settings-kde
+systemd/user/plasma-ksplash.service.d/aptosid.conf usr/lib/systemd/user/plasma-ksplash.service.d
 avatars/Fred.png usr/share/plasma/avatars

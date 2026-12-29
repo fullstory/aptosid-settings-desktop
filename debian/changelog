@@ -14,6 +14,8 @@ aptosid-settings-desktop (1:20261229.1) UNRELEASED; urgency=medium
     could stay black.
   * aptosid-settings-common: the shell's colours, prompt and tools are
     set for every user in one file, no longer in each home.
+  * aptosid-settings-kde: Plasma Bigscreen shows aptosid's splash screen
+    too.
 
  -- Kel Modderman <kelvmod@gmail.com>  Tue, 29 Dec 2026 12:37:34 +1000
 
