@@ -26,7 +26,7 @@ Description: provide common default desktop settings for aptosid
 
 Package: aptosid-settings-conky
 Depends: ${misc:Depends},
- conky-all,
+ conky-all (>= 1.25),
  inxi
 Architecture: all
 Description: aptosid desktop system-information panel

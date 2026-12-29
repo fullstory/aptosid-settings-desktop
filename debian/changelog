@@ -16,6 +16,8 @@ aptosid-settings-desktop (1:20261229.1) UNRELEASED; urgency=medium
     set for every user in one file, no longer in each home.
   * aptosid-settings-kde: Plasma Bigscreen shows aptosid's splash screen
     too.
+  * aptosid-settings-conky: use the new names of conky's settings, this
+    needs conky 1.25 or newer.
 
  -- Kel Modderman <kelvmod@gmail.com>  Tue, 29 Dec 2026 12:37:34 +1000
 
