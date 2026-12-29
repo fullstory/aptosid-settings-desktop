@@ -1,0 +1,19 @@
+#!/bin/sh
+# Start sway with the system's keyboard layout, and with aptosid's config where
+# the user has none.
+
+if [ -z "${XKB_DEFAULT_LAYOUT-}" ] && [ -r /etc/default/keyboard ]; then
+	. /etc/default/keyboard
+	export XKB_DEFAULT_LAYOUT="${XKBLAYOUT-}"
+	export XKB_DEFAULT_VARIANT="${XKBVARIANT-}"
+	export XKB_DEFAULT_MODEL="${XKBMODEL-}"
+	export XKB_DEFAULT_OPTIONS="${XKBOPTIONS-}"
+fi
+
+# where sway itself looks, before /etc
+xdg="${XDG_CONFIG_HOME:-${HOME}/.config}"
+for config in "${HOME}/.sway" "${xdg}/sway" "${HOME}/.i3" "${xdg}/i3"; do
+	[ ! -e "${config}/config" ] || exec sway "$@"
+done
+
+exec sway -c /usr/share/aptosid-settings-sway/config "$@"

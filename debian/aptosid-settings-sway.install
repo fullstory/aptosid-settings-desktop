@@ -1,6 +1,8 @@
 sway/* usr/share/aptosid-settings-sway
 wayland-sessions/sway-uwsm.desktop usr/share/wayland-sessions
+libexec/aptosid-sway usr/libexec/aptosid-settings-sway
 libexec/aptosid-sway-hints usr/libexec/aptosid-settings-sway
+systemd/user/wayland-wm@sway.desktop.service.d/10-aptosid.conf usr/lib/systemd/user/wayland-wm@sway.desktop.service.d
 schemas/*_aptosid-settings-sway.gschema.override usr/share/glib-2.0/schemas
 xdg/sway-mimeapps.list etc/xdg
 waybar/sway/* usr/share/aptosid-settings-sway/waybar

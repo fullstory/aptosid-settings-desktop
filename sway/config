@@ -1,4 +1,4 @@
-# Default config for sway
+# aptosid's config for sway, used until you have one of your own.
 #
 # Copy this to ~/.config/sway/config and edit it to your liking.
 #
@@ -74,12 +74,8 @@ exec swayidle -w \
 #
 # You can get the names of your inputs by running: swaymsg -t get_inputs
 # Read `man 5 sway-input` for more information about this section.
-input "type:keyboard" {
-    xkb_layout ""
-    xkb_variant ""
-    xkb_model ""
-    xkb_options ""
-}
+#
+# The keyboard layout is the system's, from /etc/default/keyboard.
 
 input "type:touchpad" {
        dwt enabled
@@ -311,7 +307,7 @@ smart_gaps on
 #
 # Color scheme
 #
-include colorscheme
+include /usr/share/aptosid-settings-sway/colorscheme
 
 #                       Border  BG      Text    Ind     Child Border
 client.focused          $base0D $base0D $base00 $base08 $base0D
