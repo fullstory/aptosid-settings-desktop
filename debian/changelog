@@ -22,6 +22,8 @@ aptosid-settings-desktop (1:20261229.1) UNRELEASED; urgency=medium
     them.
   * aptosid-settings-sway: sway starts with aptosid's config where the
     user has none, and with the system's keyboard layout.
+  * aptosid-settings-lxqt: every user gets aptosid's look, the system's
+    keyboard layout and the cursor in LXQt on Wayland.
 
  -- Kel Modderman <kelvmod@gmail.com>  Tue, 29 Dec 2026 12:37:34 +1000
 

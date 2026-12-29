@@ -1,0 +1,38 @@
+#!/bin/sh
+# SDDM's command for Wayland sessions. Before LXQt starts, labwc gets aptosid's
+# look if the user has no settings for it. The system's keyboard layout and
+# LXQt's cursor count unless labwc's environment file names others.
+
+config="${XDG_CONFIG_HOME:-${HOME}/.config}"
+
+# cursor KEY, the user's or the system's
+cursor() {
+	cat "${config}/lxqt/session.conf" /etc/xdg/lxqt/session.conf 2> /dev/null |
+		sed -n "s/^cursor_$1=//p" | head -n 1
+}
+
+case "$*" in
+*startlxqtwayland*)
+	if [ ! -d "${config}/labwc" ]; then
+		mkdir -p "${config}/labwc"
+		sed 's/Vent/Vent-dark/' /usr/share/lxqt/wayland/labwc/rc.xml \
+			> "${config}/labwc/rc.xml"
+		sed 's#/usr/share/lxqt/wallpapers/[^ "]*#/usr/share/wallpapers/aptosid-psamathe.png#' \
+			/usr/share/lxqt/wayland/labwc/autostart > "${config}/labwc/autostart"
+	fi
+	if [ -r /etc/default/keyboard ] &&
+		! grep -qs '^XKB_DEFAULT_' "${config}/labwc/environment"; then
+		. /etc/default/keyboard
+		export XKB_DEFAULT_LAYOUT="${XKBLAYOUT-}"
+		export XKB_DEFAULT_VARIANT="${XKBVARIANT-}"
+		export XKB_DEFAULT_MODEL="${XKBMODEL-}"
+		export XKB_DEFAULT_OPTIONS="${XKBOPTIONS-}"
+	fi
+	if ! grep -qs '^XCURSOR_' "${config}/labwc/environment"; then
+		export XCURSOR_THEME="$(cursor theme)"
+		export XCURSOR_SIZE="$(cursor size)"
+	fi
+	;;
+esac
+
+exec /etc/sddm/wayland-session "$@"
