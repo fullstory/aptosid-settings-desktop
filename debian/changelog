@@ -1,9 +1,5 @@
-aptosid-settings-desktop (1:20261229.1) UNRELEASED; urgency=medium
+aptosid-settings-desktop (1:20261229.1) unstable; urgency=medium
 
-  [ Stefan Lippers-Hollmann ]
-  * NOT RELEASED YET
-
-  [ Kel Modderman ]
   * labwc, sway, Hyprland: start Waybar at login again, Debian's package
     no longer does.
   * minimal-installer-aptosid: new package, a session for an installer-
