@@ -18,6 +18,8 @@ aptosid-settings-desktop (1:20261229.1) UNRELEASED; urgency=medium
     too.
   * aptosid-settings-conky: use the new names of conky's settings, this
     needs conky 1.25 or newer.
+  * aptosid-settings-lxqt: drop the settings for Miriway, no image uses
+    them.
 
  -- Kel Modderman <kelvmod@gmail.com>  Tue, 29 Dec 2026 12:37:34 +1000
 
