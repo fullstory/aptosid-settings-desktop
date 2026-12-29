@@ -1,0 +1,7 @@
+fluxbox/init usr/share/aptosid-settings-fluxbox
+fluxbox/menu usr/share/aptosid-settings-fluxbox
+fluxbox/xdg usr/share/aptosid-settings-fluxbox
+fluxbox/theme.cfg usr/share/fluxbox/styles/aptosid-psamathe
+fluxbox/45aptosid-settings-fluxbox etc/X11/Xsession.d
+fluxbox/aptosid-fluxbox-polkit.desktop etc/xdg/autostart
+schemas/*_aptosid-settings-fluxbox.gschema.override usr/share/glib-2.0/schemas

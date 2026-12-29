@@ -97,6 +97,34 @@ Description: provide default Cinnamon settings for aptosid
  configurable by the local user and don't override already existing user
  profiles.
 
+Package: aptosid-settings-fluxbox
+Depends: ${misc:Depends},
+ aptosid-art-wallpaper-psamathe,
+ aptosid-settings-common,
+ fbautostart,
+ feh,
+ fluxbox,
+ fonts-noto-core,
+ gnome-themes-extra,
+ libglib2.0-bin
+Recommends: bibata-cursor-theme,
+ gvfs-backends,
+ libfm-modules,
+ lxmenu-data,
+ lxpolkit,
+ mint-y-icons,
+ network-manager-applet,
+ pcmanfm,
+ xdg-browser-launcher,
+ xfce4-notifyd
+Architecture: all
+Description: provide default Fluxbox settings for aptosid
+ Provides aptosid's style, menu and toolbar for Fluxbox.
+ .
+ This overrides Fluxbox's defaults used for new users, all settings remain
+ configurable by the local user and don't override already existing user
+ profiles.
+
 Package: aptosid-settings-gnome
 Depends: ${misc:Depends},
  aptosid-art-wallpaper-psamathe,

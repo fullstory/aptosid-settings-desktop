@@ -1,0 +1,7 @@
+session.menuFile: /usr/share/aptosid-settings-fluxbox/menu
+session.keyFile: ~/.fluxbox/keys
+session.styleFile: /usr/share/fluxbox/styles/aptosid-psamathe
+session.configVersion: 13
+session.screen0.toolbar.widthPercent: 100
+session.screen0.toolbar.tools: prevworkspace, workspacename, nextworkspace, iconbar, systemtray, clock
+session.screen0.strftimeFormat: %a %d %b, %H:%M

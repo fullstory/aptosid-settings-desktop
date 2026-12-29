@@ -1,0 +1,19 @@
+[begin] (aptosid)
+  [exec] (Terminal) {x-terminal-emulator}
+  [exec] (Files) {pcmanfm}
+  [exec] (Web browser) {x-www-browser}
+  [exec] (Applications) {pcmanfm menu://applications/}
+  [exec] (Run...) {fbrun}
+  [separator]
+  [workspaces] (Workspaces)
+  [submenu] (Styles)
+    [stylesdir] (/usr/share/fluxbox/styles)
+    [stylesdir] (~/.fluxbox/styles)
+  [end]
+  [config] (Settings)
+  [reconfig] (Reload settings)
+  [separator]
+  [exit] (Log out)
+  [exec] (Restart) {systemctl reboot}
+  [exec] (Shut down) {systemctl poweroff}
+[end]
