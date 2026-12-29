@@ -1,0 +1,27 @@
+# aptosid's defaults for interactive bash, read by /etc/bash.bashrc.
+# ~/.bashrc comes later and can undo them, e.g. with unalias cat.
+
+alias ls="ls --color=auto"
+alias grep="grep --color=auto"
+alias diff="diff --color=auto"
+alias ip="ip -color=auto"
+
+# root keeps the plain tools and prompt
+[ "${EUID}" -ne 0 ] || return 0
+
+if command -v zoxide > /dev/null; then
+	eval "$(zoxide init bash)"
+	alias cd=z
+fi
+
+if [ -f /usr/share/liquidprompt/liquidprompt ]; then
+	. /usr/share/liquidprompt/liquidprompt
+fi
+
+if command -v fzf > /dev/null; then
+	eval "$(fzf --bash)"
+fi
+
+if command -v batcat > /dev/null; then
+	alias cat="batcat -pp"
+fi

@@ -1,4 +1,4 @@
-aptosid-settings-desktop (1:20261227.1) UNRELEASED; urgency=medium
+aptosid-settings-desktop (1:20261229.1) UNRELEASED; urgency=medium
 
   [ Stefan Lippers-Hollmann ]
   * NOT RELEASED YET
@@ -12,8 +12,10 @@ aptosid-settings-desktop (1:20261227.1) UNRELEASED; urgency=medium
     labwc.
   * aptosid-settings-lxqt: sddm waits for the boot splash to quit, it
     could stay black.
+  * aptosid-settings-common: the shell's colours, prompt and tools are
+    set for every user in one file, no longer in each home.
 
- -- Kel Modderman <kelvmod@gmail.com>  Sun, 27 Dec 2026 00:23:38 +1000
+ -- Kel Modderman <kelvmod@gmail.com>  Tue, 29 Dec 2026 12:37:34 +1000
 
 aptosid-settings-desktop (1:20261226.1) unstable; urgency=medium
 
