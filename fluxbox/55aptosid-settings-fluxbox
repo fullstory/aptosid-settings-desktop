@@ -1,5 +1,6 @@
-case "${DESKTOP_SESSION##*/}" in
-	fluxbox*)
+# the program, not the session's name: Fluxbox can be the default X session
+case "$(readlink -f "$(command -v "${STARTUP%% *}")")" in
+	*/startfluxbox)
 		export XDG_CONFIG_DIRS="/usr/share/aptosid-settings-fluxbox/xdg:${XDG_CONFIG_DIRS:-/etc/xdg}"
 		export XCURSOR_THEME="${XCURSOR_THEME:-Bibata-Modern-Ice}"
 		# Fluxbox copies its settings into a home that has none; give it ours
