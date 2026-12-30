@@ -1,9 +1,5 @@
-aptosid-settings-desktop (1:20261230.1) UNRELEASED; urgency=medium
+aptosid-settings-desktop (1:20261230.1) unstable; urgency=medium
 
-  [ Stefan Lippers-Hollmann ]
-  * NOT RELEASED YET
-
-  [ Kel Modderman ]
   * aptosid-settings-fluxbox: new package, aptosid's style, menu and
     toolbar for Fluxbox.
 
